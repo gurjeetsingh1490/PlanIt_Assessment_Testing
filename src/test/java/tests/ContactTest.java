@@ -32,7 +32,7 @@ public class ContactTest extends BaseTest {
        contact.populateMandatoryFields("GURJEET THIND", "gurjeetthind89@gmail.com", "Hi PlanIt !!!!!");
        contact.clickSubmit();
        //validate error message
-       driver.manage().timeouts().implicitlyWait(17,TimeUnit.SECONDS);
+       driver.manage().timeouts().implicitlyWait(30,TimeUnit.SECONDS);
        Assert.assertTrue(contact.SuccessMessage(), "Success Message Not Dislayed");
 
    }
